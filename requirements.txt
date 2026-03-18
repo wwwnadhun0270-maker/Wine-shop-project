@@ -1,0 +1,4 @@
+ultralytics>=8.0.0
+opencv-python>=4.6.0
+pyyaml>=5.4.1
+torch>=2.0.0
